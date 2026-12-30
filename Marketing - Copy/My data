@@ -1,0 +1,49 @@
+<!doctype html lang="en">
+
+<head>
+    <title>Mustafa Elramadi</title>
+    <meta charset="UTF-8">
+
+    <h1>I am a student and learn programming</h1>
+    <img src="Black.jpg" alt+="My photo" width="40" height="40">
+    <nav href="https://instagram.com">My instgram</nav>
+
+    <div>
+        <h2> About me</h2>
+        <h4>Myname is Mustafa and I am 18 years old</h4>
+        <h4>My goal is to be a programmer and to improve my self to be the best version of my self</h4>
+    </div>
+    <div> My skills
+        <ul>
+            <li>Python</li>
+            <li>Html</li>
+            <li>Java scriot</li>
+            <li>php</li>
+        </ul>
+    </div>
+
+    <footer>
+        <a href="https://instagram.com">Instgram</a>
+        <a href="https://Facebook.com">Facebook</a>
+        <a href="https://X.com">X</a>
+        <a href="https://Telegram.com">Telegram</a>
+
+    </footer>
+
+
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+
+</body>
+
+</html>

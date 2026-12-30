@@ -1,0 +1,87 @@
+html {
+    background-color: rgb(96, 149, 136);
+
+
+}
+
+h1 {
+    color: blue;
+}
+
+.bod {
+    background-color: rgb(46, 160, 198);
+    padding: 60px 40px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    border-width: 20px;
+    border-color: rgb(2, 47, 70);
+    border-style: solid;
+    text-shadow: 0 0 0 whitesmoke;
+}
+
+.bod.h2 {
+    padding: inherit;
+    border-width: inherit;
+    border-style: inherit;
+
+}
+
+
+
+.drn {
+    background-image: url(../drn.jpg);
+    background-position: left top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 500px 500px;
+    color: white;
+
+    border-color: rgb(94, 64, 50);
+
+    padding: 20px;
+    margin: 20px blue;
+    border-style: solid;
+}
+
+
+
+
+.ice {
+    background-image: url(../ice.jpg);
+
+    background-position: left top;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+
+    background-size: 500px 700px;
+
+
+    border-color: rgb(94, 64, 50);
+    padding: 20px;
+    margin: 20px blue;
+    border-style: solid;
+
+
+
+
+}
+
+.links {
+    background-color: rgb(158, 189, 196);
+    padding: 10px;
+    margin: 10px 10px 10px 10px;
+    border-style: solid;
+    max-width: 200px;
+    line-height: 2;
+    letter-spacing: 1px;
+    text-align: left;
+    vertical-align: middle;
+    text-shadow: 1px 1px 1px rgb(219, 157, 157);
+
+
+
+}

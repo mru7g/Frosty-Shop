@@ -1,0 +1,82 @@
+<doctype html>
+         <head>
+          <title> My portfolio</title>
+          <meta="charset"= content="utf_8"/>
+         </head>
+         <hr/>
+         <body>
+          <h1>My info</h1>
+          <p>My name is <b>Mustafa</b></p>
+          <p>I am <b>available</b> for hire</p>
+          <p>My hour old price is 40$ and the new is <mark>30$</mark></p>
+          <p> visit our website from yhis link
+            <a href="https://instagram.com" target="blank">My instagram</a>
+        </p>
+          <hr/>
+          <h1>Here is some of my clients</h1>
+            <img src="download.jpg" alternate="My first client" width="50" height="30"/>
+            <img src="download (1).jpg" altrernate="My second client"width="50" height="30"/> 
+            <img src="blue.jpg" alternate="My third client" width="50" height="30"/>
+            <hr/>
+            <h1>My skills</h1>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript
+                <ul>
+                  <li>Reactjs</li>
+                  <li>Vuejs</li>
+                  <li>Angular</li>
+                    </li>          
+                      <ol start="4">
+                           <l1>v4.0</l1>
+                           <li>v5.0</li>
+                           <li>v6.0</li>
+                           <li>v7.0</li>
+                           <li>v8.0</li>
+                     </ol>
+                     <li>Syeltye</li>
+                    </ul>
+                    <li>python</li>
+            </ul>
+                
+         <ul>
+          <li>One</li>
+                <ul>
+                    <ol type="A" start="C">
+                      <li>C</li>
+                      <li>D</li>
+                      <li>E</li>
+                    </ol>
+                </ul> 
+          <li>Two</li>
+                     <ol type="I" start="3">
+                      <li>3</li>
+                      <li>4</li>
+                      <li>5</li>
+                     </ol>
+        <li>Three</li>
+                     <ol reversed type="a"start="b">
+                      <li>d</li>
+                      <li>c</li>
+                      <li>b</li>
+                     </ol>  
+
+
+                     <dl>
+                      <dt>Learn programming</dt>
+                      <dd>Learn computer science </dd>
+                      <dd>Learn database</dd>
+                      <dt>learn graphics</dt>
+                      <dd>Learn graphics</dd>
+                      <dd>learn sketching</dd>
+                    </dl> 
+
+                    
+         </ul>
+                 
+            
+
+
+         </body>
+</html>
